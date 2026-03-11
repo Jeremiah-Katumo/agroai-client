@@ -1,0 +1,7 @@
+{
+  "name": "AgroAI Management System",
+  "description": "Intelligent IoT-powered agricultural platform for real-time monitoring, predictive analytics, and precision farming insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
